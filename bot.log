@@ -1,0 +1,6 @@
+2026-04-16 20:30:07,778 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-16 20:30:07,778 - ERROR - Error: API Secret required for private endpoints
+2026-04-16 20:33:29,806 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-16 20:33:31,497 - INFO - Response: {}
+2026-04-16 20:36:39,961 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-16 20:36:43,920 - INFO - Response: {}
